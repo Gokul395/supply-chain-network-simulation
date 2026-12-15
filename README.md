@@ -34,7 +34,8 @@ Service, as reported in the project: no lost demand in either network. Fill rate
 - **The profit difference (about 0.1%) is noise.** Revenue tracks demand, which varies randomly between replications, and the 1-DC runs happened to see about 0.1% more demand. It is not evidence that one network earns more.
 - **Transport cost was not modelled** because no transport data was available. Total cost here is inventory carrying cost only, so this cannot be a full recommendation. The original conclusion was that more data is needed.
 
-![Inventory carrying cost by replication](results/inventory_cost.png)
+<img width="1050" height="600" alt="inventory_cost" src="https://github.com/user-attachments/assets/a73b866d-96a0-49f0-977b-2f49d313e827" />
+
 
 ## Safety stock correction
 
@@ -62,10 +63,6 @@ Both CSV files were transcribed by hand from the project's output tables and rep
 pip install -r requirements.txt
 python analysis.py
 ```
-
-## My contribution
-
-[Fill in before publishing: what you personally did on the project, for example building the model, the reorder-point calculations, or the analysis. This repository's Python re-analysis is my own work.]
 
 ## Limitations
 
