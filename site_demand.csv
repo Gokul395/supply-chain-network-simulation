@@ -1,0 +1,7 @@
+network,site,weekly_demand,avg_daily_demand,sigma_daily_demand,lead_time_days,report_safety_stock,report_reorder_point,report_reorder_qty
+3DC,DC Birmingham,1190,170,5.6,1,5,176,170
+3DC,DC Leeds,3850,550,18.3,1,17,567,550
+3DC,DC Glasgow,3920,560,18.6,1,18,578,560
+3DC,W London,8960,1280,42.6,1,41,1319,1280
+1DC,DC Sheffield,8960,1280,42.6,1,41,1319,1280
+1DC,W London,8960,1280,42.6,1,41,1319,1280
